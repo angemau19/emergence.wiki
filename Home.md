@@ -1,4 +1,4 @@
-# Discovery – The Evolution of Peer Production
+# Discovery – The evolution of peer production
 
 Welcome to the *Discovery* wiki!
 
